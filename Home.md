@@ -1,1 +1,1 @@
-Welcome to the lra wiki!
+Welcome to the laravel react admin wiki!
